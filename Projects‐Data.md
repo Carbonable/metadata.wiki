@@ -1,4 +1,4 @@
-# Projects Data
+# Carbonable Projects
 ---
 ## **Generic Organization Data**
 - [ ] name : Carbonable Projects (0x436172626f6e61626c652050726f6a65637473)
