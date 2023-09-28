@@ -17,8 +17,8 @@ Celebrate the inception with Costa Rica's green spectacle! Nabbing this inaugura
 - [ ] Country : Costa Rica
 - [ ] End date : 2052
 - [ ] Project color (Green, Blue, Brown) : Green
-- [ ] Project type (ARR, RED++, etc...) : ARR
-- [ ] Project category (Regeneration, Conservation) : Regeneration
+- [ ] Project type (ARR, RED++, etc) : ARR
+- [ ] Project category (Forest, Mangrove, etc) : Forest
 - [ ] Status : Active
 - [ ] Source (Carbonable, Other) : Carbonable
 - [ ] Total Project estimated carbon units (t) : 1573
