@@ -1,1 +1,1 @@
-Welcome to the metadata wiki!
+This wiki will contained input data for Projects
