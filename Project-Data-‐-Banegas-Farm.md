@@ -1,5 +1,4 @@
 # **Banegas Farm**
----
 ## **Project Data**
 - Project name : Carbonable - Banegas Farm
 - description : "Carbonable Inaugural Banegas Farm NFTs: The Genesis of Green Greatness! 
