@@ -1,6 +1,6 @@
 # Carbonable Projects
 ---
-## **Generic (ERC-3525) Organization Data**
+## **Carbonable (ERC-3525) Organization Data**
 - name : Carbonable Projects (0x436172626f6e61626c652050726f6a65637473)
 - symbol : CARB (0x43415242)
 - Value Decimals (1 unite de value) : 6
