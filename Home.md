@@ -8,3 +8,4 @@
 ## Projects 
 
 ### [Banegas Farm](https://github.com/Carbonable/metadata/wiki/Project-Data-%E2%80%90-Banegas-Farm#banegas-farm)
+### [Las Delicias](https://github.com/Carbonable/metadata/wiki/Project-Data-%E2%80%90-Las-Delicias#las-delicias)
